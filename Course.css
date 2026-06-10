@@ -1,0 +1,22 @@
+.Container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  
+}
+
+.Card {
+  border:3px solid;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+
+#enroll{
+    height: 40px;
+    width: 100px;
+    background-color: rgb(9, 145, 9);
+    color:#ffffff;
+    border-radius: 5px;
+    font-weight: bold;
+}
